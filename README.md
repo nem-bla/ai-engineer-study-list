@@ -53,6 +53,19 @@ Then build one thing with it.
 
 ★ = the one I talk about in the Reel.
 
+## The papers: how modern LLMs work, in order
+
+Read the abstract and the figures first. All free on arXiv.
+
+1. **Attention Is All You Need** (Vaswani et al., 2017). The Transformer: self-attention, no recurrence. The T in GPT.
+   https://arxiv.org/abs/1706.03762
+2. **Language Models are Few-Shot Learners** (Brown et al., 2020). GPT-3: 175B parameters, new tasks from a few examples in the prompt, no fine-tuning.
+   https://arxiv.org/abs/2005.14165
+3. **Training language models to follow instructions with human feedback** (Ouyang et al., 2022). InstructGPT and RLHF: people preferred a 1.3B model's answers over 175B GPT-3's.
+   https://arxiv.org/abs/2203.02155
+4. **Training Compute-Optimal Large Language Models** (Hoffmann et al., 2022). Chinchilla: double the parameters, double the data. 70B on 4× the data beat 280B Gopher on the same compute.
+   https://arxiv.org/abs/2203.15556
+
 ---
 
 Links checked November 2026. If one breaks, open an issue.
