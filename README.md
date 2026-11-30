@@ -66,6 +66,39 @@ Read the abstract and the figures first. All free on arXiv.
 4. **Training Compute-Optimal Large Language Models** (Hoffmann et al., 2022). Chinchilla: double the parameters, double the data. 70B on 4× the data beat 280B Gopher on the same compute.
    https://arxiv.org/abs/2203.15556
 
+## Free certificates for an AI job
+
+The three I'd get if I were looking for an AI job, in order. All free, certificate included.
+
+1. **Anthropic Academy, Building with the Claude API.** Calling the API, tool use and RAG, with a free certificate of completion. The course is moving to academy.claude.com in early December 2026; search for the course name there.
+   https://academy.claude.com/
+   Current course page until the move: https://anthropic.skilljar.com/claude-with-the-anthropic-api
+   Take the free version. The Coursera version charges for its certificate.
+2. **Hugging Face, AI Agents Course.** How agents think, call tools and act in a loop, and you build them in smolagents, LlamaIndex and LangGraph. The certificate is free, with no deadline.
+   https://huggingface.co/learn/agents-course
+3. **Kaggle Learn, Intro to Machine Learning.** Classic machine learning, not just LLMs. Free, about 3 hours.
+   https://www.kaggle.com/learn/intro-to-machine-learning
+
+A certificate won't get you hired on its own. Put it next to a project you built, like the ones below.
+
+## 3 projects for your resume
+
+The three I'd put on my resume if I needed an interview tomorrow. Put each one on GitHub with a short demo video.
+
+1. **A RAG system** with vector embeddings, retrieval evaluation and reranking. Check that the right chunk comes back before you tune anything else.
+   Start here: Anthropic, Contextual Retrieval (chunking, embeddings, measuring failed retrievals, reranking)
+   https://www.anthropic.com/research/contextual-retrieval
+2. **A multi-agent pipeline in LangGraph.** One agent plans, a few work in parallel, and one judges the output. Show what happens when one agent fails: it times out, retries, and the judge still checks the result.
+   Start here: LangGraph docs, Workflows and agents (parallel workers, orchestrator and workers, evaluator)
+   https://docs.langchain.com/oss/python/langgraph/workflows-agents
+   Also good: Anthropic, How we built our multi-agent research system
+   https://www.anthropic.com/research/multi-agent-research-system
+3. **A browser agent.** Give it a goal, and it navigates through web pages until the goal is met.
+   Start here: Microsoft, Playwright MCP (lets a model drive a real browser)
+   https://github.com/microsoft/playwright-mcp
+   Or: browser-use (a Python library for browser agents)
+   https://github.com/browser-use/browser-use
+
 ---
 
 Links checked November 2026. If one breaks, open an issue.
