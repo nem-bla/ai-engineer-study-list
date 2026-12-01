@@ -99,6 +99,42 @@ The three I'd put on my resume if I needed an interview tomorrow. Put each one o
    Or: browser-use (a Python library for browser agents)
    https://github.com/browser-use/browser-use
 
+## 3 more projects that will get you interviews
+
+Three more I'd build this week. Same rule: put each one on GitHub with a short demo video.
+
+1. **An eval suite.** A golden dataset with happy paths, edge cases, adversarial prompts and real production failures. Run it on every change, so you can show a prompt got better instead of guessing.
+   Start here: Claude docs, Define success criteria and build evaluations
+   https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+   For the adversarial prompts: promptfoo, Red teaming
+   https://www.promptfoo.dev/docs/red-team/
+2. **An MCP server, built from scratch.** Companies build their own to connect their LLMs to legacy databases and systems. Build one that connects a model to a real database or tool.
+   Start here: Model Context Protocol, Build an MCP server
+   https://modelcontextprotocol.io/docs/develop/build-server
+3. **Fine-tune a small open model with LoRA** (low-rank adaptation) on one narrow task. Show where it beats a prompt, and where it doesn't.
+   Start here: Hugging Face LLM Course, LoRA (Low-Rank Adaptation)
+   https://huggingface.co/learn/llm-course/chapter11/4
+   Free GPU notebooks to run it: Unsloth
+   https://unsloth.ai/docs/get-started/unsloth-notebooks
+
+## 3 questions to answer before an AI engineer interview
+
+The three I'd make sure I could answer. The short answer first, then where to go deeper.
+
+1. **Your RAG app gives a wrong answer. Did retrieval break, or generation?** Check what was retrieved first. If the right chunk isn't there, it's retrieval.
+   Go deeper: Ragas, Context Recall (measures whether retrieval found what the answer needs)
+   https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/context_recall/
+2. **Your agent works 9 out of 10 times. How do you troubleshoot the 10th?** Log every step, add retries and timeouts, and a fallback.
+   Go deeper: Anthropic, Building effective agents
+   https://www.anthropic.com/research/building-effective-agents
+3. **How would you cut the cost of an agent in production?** Cache repeated prompts, route easy requests to smaller models, and trim the context.
+   Go deeper: Claude docs, Prompt caching
+   https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+   RouteLLM (sends easy requests to cheaper models)
+   https://github.com/lm-sys/RouteLLM
+   Anthropic, Effective context engineering for AI agents
+   https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+
 ---
 
-Links checked November 2026. If one breaks, open an issue.
+Links checked November and December 2026. If one breaks, open an issue.
