@@ -10,6 +10,7 @@ New to AI? Start at the bottom with [Understand how AI learns](#understand-how-a
 
 Newest first. Tap one to jump to its links.
 
+- **Dec 2** · [3 GitHub repos I'd learn from to get AI interviews](#3-github-repos-id-learn-from-to-get-ai-interviews)
 - **Dec 1** · [3 more projects that will get you interviews](#3-more-projects-that-will-get-you-interviews)
 - **Dec 1** · [3 questions to answer before an AI engineer interview](#3-questions-to-answer-before-an-ai-engineer-interview)
 - **Nov 30** · [3 projects for your resume](#3-projects-for-your-resume)
@@ -19,6 +20,22 @@ Newest first. Tap one to jump to its links.
 - **Nov 27** · [Understand how AI learns](#understand-how-ai-learns)
 
 ---
+
+## 3 GitHub repos I'd learn from to get AI interviews
+
+*From my Reel on Dec 2, 2026.*
+
+If I wanted AI engineer interviews next week, these are the three repos I'd learn from. Pick one, learn and build with it, and put it on your resume.
+
+1. **nanochat, by Andrej Karpathy.** Train your own small ChatGPT: tokenizer, pretraining, fine-tuning, evaluation and inference, with a chat UI at the end.
+   https://github.com/karpathy/nanochat
+2. **RAG Techniques.** Every trick for better retrieval quality, each in its own notebook tutorial.
+   https://github.com/NirDiamant/RAG_Techniques
+3. **Awesome LLM Apps.** 100+ working agent and RAG apps. Clone one and make it yours to solve a specific problem.
+   https://github.com/Shubhamsaboo/awesome-llm-apps
+
+[↑ Back to the list](#find-the-reel-you-just-watched)
+
 
 ## 3 more projects that will get you interviews
 
