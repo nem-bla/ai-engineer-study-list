@@ -10,6 +10,7 @@ New to AI? Start at the bottom with [Understand how AI learns](#understand-how-a
 
 Newest first. Tap one to jump to its links.
 
+- **Dec 3** · [Software engineer to AI engineer: the translation](#software-engineer-to-ai-engineer-the-translation)
 - **Dec 2** · [3 GitHub repos I'd learn from to get AI interviews](#3-github-repos-id-learn-from-to-get-ai-interviews)
 - **Dec 1** · [3 more projects that will get you interviews](#3-more-projects-that-will-get-you-interviews)
 - **Dec 1** · [3 questions to answer before an AI engineer interview](#3-questions-to-answer-before-an-ai-engineer-interview)
@@ -20,6 +21,27 @@ Newest first. Tap one to jump to its links.
 - **Nov 27** · [Understand how AI learns](#understand-how-ai-learns)
 
 ---
+
+## Software engineer to AI engineer: the translation
+
+*From my Reel on Dec 3, 2026.*
+
+If you're a software engineer, you already know half of AI engineering. Each skill below maps to something you've done before.
+
+1. **Structured output** (you know: REST APIs). Ask the model to send back JSON that matches a schema.
+   Start here: Claude docs, Structured outputs
+   https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+2. **RAG** (you know: search). Search your own data, then put a model on top of the results.
+   Start here: Claude Cookbooks, Retrieval Augmented Generation (basic RAG, then summaries, then reranking, each one measured)
+   https://github.com/anthropics/claude-cookbooks/blob/main/capabilities/retrieval_augmented_generation/guide.ipynb
+3. **Evals** (you know: unit tests). Same idea, but the answer changes every run.
+   Start here: Hamel Husain, AI Evals: Everything You Need to Know
+   https://hamel.dev/blog/posts/evals-faq/
+4. **Agents** (you know: a while loop). The model decides which function to call each round.
+   Start here: Claude docs, Tool use with Claude (read "How tool use works")
+   https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+
+[↑ Back to the list](#find-the-reel-you-just-watched)
 
 ## 3 GitHub repos I'd learn from to get AI interviews
 
