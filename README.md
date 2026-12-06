@@ -10,6 +10,7 @@ New to AI? Start at the bottom with [Understand how AI learns](#understand-how-a
 
 Newest first. Tap one to jump to its links.
 
+- **Dec 6** · [Study these 3, in order, to get hired in AI](#study-these-3-in-order-to-get-hired-in-ai)
 - **Dec 3** · [Software engineer to AI engineer: the translation](#software-engineer-to-ai-engineer-the-translation)
 - **Dec 2** · [3 GitHub repos I'd learn from to get AI interviews](#3-github-repos-id-learn-from-to-get-ai-interviews)
 - **Dec 1** · [3 more projects that will get you interviews](#3-more-projects-that-will-get-you-interviews)
@@ -19,6 +20,24 @@ Newest first. Tap one to jump to its links.
 - **Nov 29** · [The papers: how modern LLMs work, in order](#the-papers-how-modern-llms-work-in-order)
 - **Nov 28** · [Build an AI agent](#build-an-ai-agent)
 - **Nov 27** · [Understand how AI learns](#understand-how-ai-learns)
+
+---
+
+## Study these 3, in order, to get hired in AI
+
+*From my Reel on Dec 6, 2026.*
+
+I got hired in AI before finishing my master's. If you want a job in AI, study these three, in this order.
+
+1. **AI Engineering Field Guide** (Alexey Grigorev, on GitHub). Built from thousands of real AI engineer job posts: what to learn, what interviews ask, and how to handle offers.
+   https://github.com/alexeygrigorev/ai-engineering-field-guide
+2. **12-Factor Agents** (Dex Horthy, HumanLayer). A 17-minute talk and a free guide on making AI agents reliable enough for real customers.
+   Talk: https://www.youtube.com/watch?v=8kMaTybvDUw
+   Guide: https://github.com/humanlayer/12-factor-agents
+3. **Agentic AI** (Andrew Ng, DeepLearning.AI). About 10 hours on reflection, tool use, evals, error analysis, and cost and latency. Free to watch; the certificate needs a paid plan.
+   https://www.deeplearning.ai/courses/agentic-ai/
+
+[↑ Back to the list](#find-the-reel-you-just-watched)
 
 ---
 
