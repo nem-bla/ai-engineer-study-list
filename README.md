@@ -10,6 +10,7 @@ New to AI? Start at the bottom with [Understand how AI learns](#understand-how-a
 
 Newest first. Tap one to jump to its links.
 
+- **Dec 9** · [Forward deployed engineer: what it is and how to get started](#forward-deployed-engineer-what-it-is-and-how-to-get-started)
 - **Dec 6** · [Study these 3, in order, to get hired in AI](#study-these-3-in-order-to-get-hired-in-ai)
 - **Dec 3** · [Software engineer to AI engineer: the translation](#software-engineer-to-ai-engineer-the-translation)
 - **Dec 2** · [3 GitHub repos I'd learn from to get AI interviews](#3-github-repos-id-learn-from-to-get-ai-interviews)
@@ -20,6 +21,34 @@ Newest first. Tap one to jump to its links.
 - **Nov 29** · [The papers: how modern LLMs work, in order](#the-papers-how-modern-llms-work-in-order)
 - **Nov 28** · [Build an AI agent](#build-an-ai-agent)
 - **Nov 27** · [Understand how AI learns](#understand-how-ai-learns)
+
+---
+
+## Forward deployed engineer: what it is and how to get started
+
+*From my Reel on Dec 9, 2026.*
+
+Forward deployed engineer (FDE) job postings went up over 1,000% from January to August 2026, against the same months of 2025, and the median advertised salary is over $188K (Lightcast data, via Fortune). You get embedded inside a company, work with their subject matter experts, and build custom AI solutions that fit into their workflow. You own it end to end.
+
+**What the job is**
+
+1. **Fortune: forward deployed engineers.** The postings data, the pay, and what the role looks like.
+   https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/
+
+**What you'd build for a client**
+
+2. **Building effective agents** (Anthropic). When to use a simple workflow and when you need an agent. Start here before you build anything for a customer.
+   https://www.anthropic.com/research/building-effective-agents
+3. **12-Factor Agents** (Dex Horthy, HumanLayer). How to make agents reliable enough for real customers.
+   https://github.com/humanlayer/12-factor-agents
+4. **Contextual Retrieval** (Anthropic). RAG over a company's own documents, and how to measure when retrieval fails.
+   https://www.anthropic.com/research/contextual-retrieval
+5. **Build an MCP server** (Model Context Protocol). How you connect a model to a client's own databases and tools.
+   https://modelcontextprotocol.io/docs/develop/build-server
+6. **Build evaluations** (Claude docs). How you prove to a client that your solution works, and keeps working.
+   https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+
+[↑ Back to the list](#find-the-reel-you-just-watched)
 
 ---
 
