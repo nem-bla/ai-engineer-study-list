@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="How to become an AI engineer, for free. Every free link from my Reels, in order.">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="420" rx="24" fill="#111"/>
+  <rect width="1280" height="420" rx="24" fill="url(#g)"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="72" y="64" width="250" height="44" rx="10" fill="#FFD84D"/>
+    <text x="197" y="94" text-anchor="middle" font-size="20" font-weight="800" fill="#111" letter-spacing="2">FREE · IN ORDER</text>
+    <text x="72" y="190" font-size="64" font-weight="800" fill="#fff" letter-spacing="-1.5">How to become</text>
+    <text x="72" y="262" font-size="64" font-weight="800" fill="#fff" letter-spacing="-1.5">an AI engineer, <tspan fill="#FFD84D">for free.</tspan></text>
+    <text x="72" y="320" font-size="24" fill="#fff" fill-opacity="0.6">Every free link from my Reels, newest first. All free to read or watch.</text>
+    <text x="72" y="364" font-size="22" font-weight="700" fill="#FFD84D">@nemblagojevic</text>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">
+    <line x1="1000" y1="96" x2="1000" y2="336" stroke="#fff" stroke-opacity="0.25" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+    <circle cx="1000" cy="96" r="12" fill="#FFD84D"/><text x="1026" y="102">Learn</text>
+    <circle cx="1000" cy="176" r="12" fill="#FFD84D"/><text x="1026" y="182">Build</text>
+    <circle cx="1000" cy="256" r="12" fill="#FFD84D"/><text x="1026" y="262">Measure</text>
+    <circle cx="1000" cy="336" r="12" fill="#111" stroke="#FFD84D" stroke-width="4"/><text x="1026" y="342">Get hired</text>
+  </g>
+</svg>
