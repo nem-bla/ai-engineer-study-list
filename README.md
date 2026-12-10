@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-11-FFD84D?style=for-the-badge&labelColor=111111" alt="11 Reels">
+  <img src="https://img.shields.io/badge/Reels-12-FFD84D?style=for-the-badge&labelColor=111111" alt="12 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -23,6 +23,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;10** · [Part 3: learn RAG, free, in this order](#part-3-learn-rag-free-in-this-order)<br><sub>4 steps, from basic RAG to measuring retrieval</sub>
 - **Dec&nbsp;9** · [Forward deployed engineer: what it is and how to get started](#forward-deployed-engineer-what-it-is-and-how-to-get-started)<br><sub>The job, and 5 things you'd build for a client</sub>
 - **Dec&nbsp;6** · [Study these 3, in order, to get hired in AI](#study-these-3-in-order-to-get-hired-in-ai)<br><sub>A field guide, a talk, a course</sub>
 - **Dec&nbsp;3** · [Software engineer to AI engineer: the translation](#software-engineer-to-ai-engineer-the-translation)<br><sub>4 skills, each mapped to one you know</sub>
@@ -39,9 +40,24 @@ Newest first. Tap one to jump to its links.
 
 Pick the line that fits you and go in this order.
 
-- 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
+- 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## Part 3: learn RAG, free, in this order
+
+<sub>🎬 From my Reel on Dec 10, 2026</sub>
+
+RAG means you search your own data, then put a model on top of the results. Part 1 was [how AI learns](#understand-how-ai-learns), Part 2 was [building an agent](#build-an-ai-agent). Here's RAG, in this order.
+
+1. **[Claude's RAG cookbook](https://github.com/anthropics/claude-cookbooks/blob/main/capabilities/retrieval_augmented_generation/guide.ipynb)** (Anthropic). You build basic RAG, then add summaries, then reranking, and you measure every step.
+2. **[Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval)** (Anthropic). It cut failed retrievals by 49%, and by 67% with reranking.
+3. **[RAG Techniques](https://github.com/NirDiamant/RAG_Techniques)** (on GitHub). Every trick for better retrieval, each in its own notebook.
+4. **[Ragas, Context Recall](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/context_recall/).** Tells you if retrieval actually found what the answer needs.
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
