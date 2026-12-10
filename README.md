@@ -14,6 +14,11 @@
 </p>
 
 <p align="center">
+  <a href="https://claude.ai/artifact/RdgtKr7eCFYbX695djQotD"><img src="https://img.shields.io/badge/Read%20it%20as%20a%20magazine-with%20checklists%20%E2%86%92-FFD84D?style=for-the-badge&labelColor=111111" alt="Read it as a magazine, with checklists"></a><br>
+  <sub>Same links, one page per Reel. Tick them off as you go.</sub>
+</p>
+
+<p align="center">
   <a href="https://www.instagram.com/nemblagojevic/"><img src="https://img.shields.io/badge/Instagram-@nemblagojevic-111111?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.tiktok.com/@nemblagojevic"><img src="https://img.shields.io/badge/TikTok-@nemblagojevic-111111?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"></a>
   <a href="https://www.youtube.com/@nemblagojevic"><img src="https://img.shields.io/badge/YouTube-@nemblagojevic-111111?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
