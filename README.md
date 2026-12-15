@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-13-FFD84D?style=for-the-badge&labelColor=111111" alt="13 Reels">
+  <img src="https://img.shields.io/badge/Reels-14-FFD84D?style=for-the-badge&labelColor=111111" alt="14 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -28,6 +28,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;15** · [30 GitHub repos I'd star to become an AI engineer](#30-github-repos-id-star-to-become-an-ai-engineer)<br><sub>Learn, build agents, add tools and data, test, run your own models</sub>
 - **Dec&nbsp;13** · [3 Claude Code plugins I rate 10/10](#3-claude-code-plugins-i-rate-1010)<br><sub>Current docs, Karpathy's rules, grill-me</sub>
 - **Dec&nbsp;10** · [Part 3: learn RAG, free, in this order](#part-3-learn-rag-free-in-this-order)<br><sub>4 steps, from basic RAG to measuring retrieval</sub>
 - **Dec&nbsp;9** · [Forward deployed engineer: what it is and how to get started](#forward-deployed-engineer-what-it-is-and-how-to-get-started)<br><sub>The job, and 5 things you'd build for a client</sub>
@@ -49,6 +50,70 @@ Pick the line that fits you and go in this order.
 - 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## 30 GitHub repos I'd star to become an AI engineer
+
+<sub>🎬 From my Reel on Dec 15, 2026</sub>
+
+If I was starting from zero, these are the thirty GitHub repos I'd star, in this order.
+
+**Learn**
+
+1. **[Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners).** Microsoft. 21 lessons on building with generative AI.
+2. **[AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners).** Microsoft. 18 lessons on building AI agents.
+3. **[Hugging Face Agents Course](https://github.com/huggingface/agents-course).** Hugging Face's free agents course.
+4. **[LLM Course](https://github.com/mlabonne/llm-course).** Maxime Labonne. Roadmaps and Colab notebooks.
+5. **[AI Engineering](https://github.com/chiphuyen/aie-book).** Chip Huyen. Resources that go with the book *AI Engineering*.
+6. **[Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide).** DAIR.AI. Prompting, context engineering, RAG and agents.
+
+**Build agents**
+
+7. **[LangGraph](https://github.com/langchain-ai/langgraph).** Agents as graphs, from LangChain.
+8. **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python).** A small framework for multi-agent workflows.
+9. **[Pydantic AI](https://github.com/pydantic/pydantic-ai).** Typed Python agents.
+10. **[smolagents](https://github.com/huggingface/smolagents).** Hugging Face. Agents that write code to act.
+11. **[Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python).** Anthropic's SDK for building agents on Claude.
+
+**Give them tools**
+
+12. **[MCP Servers](https://github.com/modelcontextprotocol/servers).** The Model Context Protocol reference servers.
+13. **[FastMCP](https://github.com/PrefectHQ/fastmcp).** Build MCP servers and clients in Python.
+
+**Feed them data**
+
+14. **[LlamaIndex](https://github.com/run-llama/llama_index).** Document processing and retrieval for AI apps.
+15. **[Docling](https://github.com/docling-project/docling).** Turn PDFs and documents into clean text for models.
+16. **[Crawl4AI](https://github.com/unclecode/crawl4ai).** Web crawling and extraction for AI.
+17. **[Firecrawl](https://github.com/firecrawl/firecrawl).** Turn websites into data your agents can use.
+18. **[pgvector](https://github.com/pgvector/pgvector).** Vector search inside Postgres.
+19. **[GraphRAG](https://github.com/microsoft/graphrag).** Microsoft. RAG over a knowledge graph.
+
+**Test them**
+
+20. **[promptfoo](https://github.com/promptfoo/promptfoo).** Test prompts, agents and RAG.
+21. **[DeepEval](https://github.com/confident-ai/deepeval).** An LLM evaluation framework.
+22. **[Ragas](https://github.com/vibrantlabsai/ragas).** Evaluations for LLM apps.
+23. **[Langfuse](https://github.com/langfuse/langfuse).** Tracing, evals and prompt management.
+
+**Make them reliable**
+
+24. **[Instructor](https://github.com/567-labs/instructor).** Structured outputs from LLMs.
+25. **[DSPy](https://github.com/stanfordnlp/dspy).** Stanford. Program language models instead of hand-writing prompts.
+26. **[LiteLLM](https://github.com/BerriAI/litellm).** Call 100+ model APIs in one format.
+
+**Run your own models**
+
+27. **[Ollama](https://github.com/ollama/ollama).** Run open models on your laptop.
+28. **[vLLM](https://github.com/vllm-project/vllm).** Fast inference and serving.
+29. **[Unsloth](https://github.com/unslothai/unsloth).** Run and fine-tune open models.
+
+**Project ideas**
+
+30. **[AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub).** Tutorials and real-world AI agent and RAG projects.
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
