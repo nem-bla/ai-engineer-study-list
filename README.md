@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-14-FFD84D?style=for-the-badge&labelColor=111111" alt="14 Reels">
+  <img src="https://img.shields.io/badge/Reels-15-FFD84D?style=for-the-badge&labelColor=111111" alt="15 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -28,6 +28,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;17** · [Part 4: learn evals, free, in this order](#part-4-learn-evals-free-in-this-order)<br><sub>4 steps, from what good looks like to comparing models</sub>
 - **Dec&nbsp;15** · [30 GitHub repos I'd star to become an AI engineer](#30-github-repos-id-star-to-become-an-ai-engineer)<br><sub>Learn, build agents, add tools and data, test, run your own models</sub>
 - **Dec&nbsp;13** · [3 Claude Code plugins I rate 10/10](#3-claude-code-plugins-i-rate-1010)<br><sub>Current docs, Karpathy's rules, grill-me</sub>
 - **Dec&nbsp;10** · [Part 3: learn RAG, free, in this order](#part-3-learn-rag-free-in-this-order)<br><sub>4 steps, from basic RAG to measuring retrieval</sub>
@@ -50,6 +51,21 @@ Pick the line that fits you and go in this order.
 - 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## Part 4: learn evals, free, in this order
+
+<sub>🎬 From my Reel on Dec 17, 2026</sub>
+
+Evals are tests for AI answers that change every run. Part 3 was [RAG](#part-3-learn-rag-free-in-this-order). Here's evals, in this order.
+
+1. **[Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices)** (OpenAI). Five steps: define the objective, collect a dataset, define metrics, run and compare, keep evaluating.
+2. **[Evaluation Guidebook](https://huggingface.co/spaces/OpenEvals/evaluation-guidebook)** (Hugging Face). From the Open LLM Leaderboard team: designing your own evals, human annotators, LLM-as-a-judge.
+3. **[Task-Specific LLM Evals that Do & Don't Work](https://eugeneyan.com/writing/evals/)** (Eugene Yan). Why generic scores barely match your app, and what to measure per task.
+4. **[promptfoo](https://github.com/promptfoo/promptfoo).** Open source. Compare models side by side on your own tests.
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
