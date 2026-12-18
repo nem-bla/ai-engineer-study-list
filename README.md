@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-15-FFD84D?style=for-the-badge&labelColor=111111" alt="15 Reels">
+  <img src="https://img.shields.io/badge/Reels-16-FFD84D?style=for-the-badge&labelColor=111111" alt="16 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -28,6 +28,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;18** · [3 AI projects you can build in a weekend](#3-ai-projects-you-can-build-in-a-weekend)<br><sub>A coding agent, photo search, a voice agent</sub>
 - **Dec&nbsp;17** · [Part 4: learn evals, free, in this order](#part-4-learn-evals-free-in-this-order)<br><sub>4 steps, from what good looks like to comparing models</sub>
 - **Dec&nbsp;15** · [30 GitHub repos I'd star to become an AI engineer](#30-github-repos-id-star-to-become-an-ai-engineer)<br><sub>Learn, build agents, add tools and data, test, run your own models</sub>
 - **Dec&nbsp;13** · [3 Claude Code plugins I rate 10/10](#3-claude-code-plugins-i-rate-1010)<br><sub>Current docs, Karpathy's rules, grill-me</sub>
@@ -51,6 +52,20 @@ Pick the line that fits you and go in this order.
 - 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## 3 AI projects you can build in a weekend
+
+<sub>🎬 From my Reel on Dec 18, 2026</sub>
+
+The guides are free. The coding agent and the voice agent need API keys that bill per use.
+
+1. **[Build your own coding agent](https://ampcode.com/how-to-build-an-agent)** (Thorsten Ball). A mini Claude Code in under 400 lines of Go: it reads, lists and edits files. Needs an Anthropic API key.
+2. **[Search your photos by describing them](https://github.com/UKPLab/sentence-transformers/blob/master/examples/sentence_transformer/applications/image-search/Image_Search.ipynb)** (Sentence Transformers). CLIP puts images and text in the same space, so "a sunset on the beach" finds the picture. Runs locally, no paid API.
+3. **[A voice agent with Pipecat](https://docs.pipecat.ai/pipecat/get-started/quickstart).** Open source. The quickstart builds a bot you talk to in your browser. [Repo](https://github.com/pipecat-ai/pipecat).
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
