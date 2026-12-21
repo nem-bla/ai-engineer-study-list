@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-16-FFD84D?style=for-the-badge&labelColor=111111" alt="16 Reels">
+  <img src="https://img.shields.io/badge/Reels-17-FFD84D?style=for-the-badge&labelColor=111111" alt="17 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -28,6 +28,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;21** · [3 AI projects for an interview tomorrow](#3-ai-projects-for-an-interview-tomorrow)<br><sub>A custom MCP server, evals in CI/CD, hybrid RAG</sub>
 - **Dec&nbsp;18** · [3 AI projects you can build in a weekend](#3-ai-projects-you-can-build-in-a-weekend)<br><sub>A coding agent, photo search, a voice agent</sub>
 - **Dec&nbsp;17** · [Part 4: learn evals, free, in this order](#part-4-learn-evals-free-in-this-order)<br><sub>4 steps, from what good looks like to comparing models</sub>
 - **Dec&nbsp;15** · [30 GitHub repos I'd star to become an AI engineer](#30-github-repos-id-star-to-become-an-ai-engineer)<br><sub>Learn, build agents, add tools and data, test, run your own models</sub>
@@ -52,6 +53,18 @@ Pick the line that fits you and go in this order.
 - 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## 3 AI projects for an interview tomorrow
+
+<sub>🎬 From my Reel on Dec 21, 2026</sub>
+
+1. **A custom MCP server for GitHub Actions and Docker.** Start with [Build an MCP server](https://modelcontextprotocol.io/docs/develop/build-server). Then read how [GitHub's official MCP server](https://github.com/github/github-mcp-server) handles workflow runs and pull requests, and how [mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) reads container logs.
+2. **An evaluation system in your CI/CD.** [Promptfoo in CI/CD](https://www.promptfoo.dev/docs/integrations/ci-cd/) runs your evals when a pull request changes a prompt. Its [assertions](https://www.promptfoo.dev/docs/configuration/expected-outputs/) can check latency and cost as well as the answer.
+3. **A hybrid RAG system with citations.** [Contextual Retrieval](https://www.anthropic.com/engineering/contextual-retrieval) combines embeddings with keyword search (BM25), then adds reranking. [Citations](https://platform.claude.com/docs/en/build-with-claude/citations) returns the exact passages behind each claim (uses the Claude API, billed per use).
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
