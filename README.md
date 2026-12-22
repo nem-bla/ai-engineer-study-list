@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-17-FFD84D?style=for-the-badge&labelColor=111111" alt="17 Reels">
+  <img src="https://img.shields.io/badge/Reels-18-FFD84D?style=for-the-badge&labelColor=111111" alt="18 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -28,6 +28,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;22** · [Part 5: learn MCP and tool use, free, in this order](#part-5-learn-mcp-and-tool-use-free-in-this-order)<br><sub>4 steps, from the architecture to code execution</sub>
 - **Dec&nbsp;21** · [3 AI projects for an interview tomorrow](#3-ai-projects-for-an-interview-tomorrow)<br><sub>A custom MCP server, evals in CI/CD, hybrid RAG</sub>
 - **Dec&nbsp;18** · [3 AI projects you can build in a weekend](#3-ai-projects-you-can-build-in-a-weekend)<br><sub>A coding agent, photo search, a voice agent</sub>
 - **Dec&nbsp;17** · [Part 4: learn evals, free, in this order](#part-4-learn-evals-free-in-this-order)<br><sub>4 steps, from what good looks like to comparing models</sub>
@@ -53,6 +54,21 @@ Pick the line that fits you and go in this order.
 - 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## Part 5: learn MCP and tool use, free, in this order
+
+<sub>🎬 From my Reel on Dec 22, 2026</sub>
+
+Tool use is how a model calls your code. MCP is one standard way to plug tools and data into any AI app. Part 4 was [evals](#part-4-learn-evals-free-in-this-order). Here's MCP, in this order.
+
+1. **[Architecture overview](https://modelcontextprotocol.io/docs/learn/architecture)** (MCP docs). Host, client and server, and the three things a server exposes: tools, resources and prompts.
+2. **[MCP for Beginners](https://github.com/microsoft/mcp-for-beginners)** (Microsoft). Free, open-source curriculum: build your first server and connect a client, in Python, TypeScript, C#, Java, JavaScript or Rust.
+3. **[Writing effective tools for AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents)** (Anthropic). Build a few tools for the jobs that matter, not one for every endpoint.
+4. **[Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp)** (Anthropic). Let the agent call tools through code: one task went from 150,000 tokens to 2,000.
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
