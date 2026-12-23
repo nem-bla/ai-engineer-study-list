@@ -19,6 +19,11 @@
 </p>
 
 <p align="center">
+  <b>Want to build an app without writing code?</b> <a href="https://lovablelabs.pxf.io/c/8450497/3802905/49205">Try Lovable</a>. The free plan gives you 5 build credits a day.<br>
+  <sub>Paid link: I earn money if you subscribe through it.</sub>
+</p>
+
+<p align="center">
   <a href="https://www.instagram.com/nemblagojevic/"><img src="https://img.shields.io/badge/Instagram-@nemblagojevic-111111?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.tiktok.com/@nemblagojevic"><img src="https://img.shields.io/badge/TikTok-@nemblagojevic-111111?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"></a>
   <a href="https://www.youtube.com/@nemblagojevic"><img src="https://img.shields.io/badge/YouTube-@nemblagojevic-111111?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
