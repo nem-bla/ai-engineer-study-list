@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/every%20link-free%20to%20read-FFD84D?style=for-the-badge&labelColor=111111" alt="Every link free to read">
-  <img src="https://img.shields.io/badge/Reels-19-FFD84D?style=for-the-badge&labelColor=111111" alt="19 Reels">
+  <img src="https://img.shields.io/badge/Reels-20-FFD84D?style=for-the-badge&labelColor=111111" alt="20 Reels">
   <img src="https://img.shields.io/badge/links%20checked-Dec%202026-FFD84D?style=for-the-badge&labelColor=111111" alt="Links checked December 2026">
 </p>
 
@@ -33,6 +33,7 @@
 
 Newest first. Tap one to jump to its links.
 
+- **Dec&nbsp;30** · [Carnegie Mellon's free AI lectures, in this order](#carnegie-mellons-free-ai-lectures-in-this-order)<br><sub>AI agents, machine learning in production, machine learning systems</sub>
 - **Dec&nbsp;27** · [3 programs that pay you while you learn AI](#3-programs-that-pay-you-while-you-learn-ai)<br><sub>Claude Corps, Apple's AI residency, MATS, with deadlines</sub>
 - **Dec&nbsp;22** · [Part 5: learn MCP and tool use, free, in this order](#part-5-learn-mcp-and-tool-use-free-in-this-order)<br><sub>4 steps, from the architecture to code execution</sub>
 - **Dec&nbsp;21** · [3 AI projects for an interview tomorrow](#3-ai-projects-for-an-interview-tomorrow)<br><sub>A custom MCP server, evals in CI/CD, hybrid RAG</sub>
@@ -60,6 +61,22 @@ Pick the line that fits you and go in this order.
 - 🌱 **New to AI:** [Understand how AI learns](#understand-how-ai-learns) → [Build an AI agent](#build-an-ai-agent) → [Learn RAG](#part-3-learn-rag-free-in-this-order) → [The papers](#the-papers-how-modern-llms-work-in-order) if you want the theory
 - 💻 **A software engineer:** [The translation](#software-engineer-to-ai-engineer-the-translation) → [Build an AI agent](#build-an-ai-agent) → [3 projects for your resume](#3-projects-for-your-resume)
 - 🎯 **Looking for an AI job:** [Study these 3](#study-these-3-in-order-to-get-hired-in-ai) → [Certificates](#free-certificates-for-an-ai-job) → [3 projects](#3-projects-for-your-resume) → [3 more](#3-more-projects-that-will-get-you-interviews) → [Interview questions](#3-questions-to-answer-before-an-ai-engineer-interview)
+
+---
+
+## Carnegie Mellon's free AI lectures, in this order
+
+<sub>🎬 From my Reel on Dec 30, 2026</sub>
+
+Real university lectures, free on YouTube. Learn some Python first. There's no certificate, and new lectures are still coming out.
+
+1. **[AI Agents](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0)** (Fall 2026). What an agent is, how it uses tools, and how it handles context and memory.
+2. **[Machine Learning in Production](https://www.youtube.com/playlist?list=PLDOc_XHH9ABE)** (Fall 2026). How to test a model, and how to get it in front of real people.
+3. **[Machine Learning Systems](https://www.youtube.com/playlist?list=PLSH_5v_OOfP8)** (Spring 2026). How models run fast on GPUs. This is the hard one, so save it for last.
+
+All of Carnegie Mellon's free computer science lectures are on [CS Learn](https://www.cs.cmu.edu/learn/).
+
+<sub>[↑ Back to the list](#find-the-reel-you-just-watched)</sub>
 
 ---
 
